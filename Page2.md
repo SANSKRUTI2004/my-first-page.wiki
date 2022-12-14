@@ -11,7 +11,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -68,7 +68,7 @@ td
 	background:yellow;
 	mso-pattern:black none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -97,7 +97,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -145,7 +145,7 @@ td
 	background:#F4CCCC;
 	mso-pattern:#F4CCCC none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -174,7 +174,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -258,7 +258,7 @@ td
 	mso-pattern:#F4CCCC none;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -305,7 +305,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -365,7 +365,7 @@ td
 	border-bottom:none;
 	border-left:none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -394,7 +394,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -477,7 +477,7 @@ td
 	background:#EFEFEF;
 	mso-pattern:#EFEFEF none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -507,7 +507,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -555,7 +555,7 @@ td
 	background:#D9D2E9;
 	mso-pattern:#D9D2E9 none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -584,7 +584,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -648,7 +648,7 @@ td
 	background:#EAD1DC;
 	mso-pattern:#EAD1DC none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -687,7 +687,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -747,7 +747,7 @@ td
 	border-bottom:.5pt solid black;
 	border-left:none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -777,7 +777,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -838,7 +838,7 @@ td
 	background:#D9EAD3;
 	mso-pattern:#D9EAD3 none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
