@@ -169,11 +169,11 @@ td
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | Number of people entering the place? |  5000 |   |   |Yes
-2 | Number of days the place is the most crowded?  | Monday and Sundays |   |   |Yes  
-3 | Time of the day it will be crowded the most?  |Morning and Afternoon |   |   |Yes 
+2 | Number of days the place is the most crowded?  | Monday and Sundays |yes   |   | 
+3 | Time of the day it will be crowded the most?  |Morning and Afternoon |Yes   |   | 
 4 |What's the central idea of maintenance of the crowd?    |Controlled by barricades   |   | Yes  |  
 5 |Why the Use of Thermal sensors?  |To manage good space between the crowd  |   |Yes   |  
-6 | Why an Identification Card for the population?  |So that only the required number of people attend the event |   |   |Yes 
+6 | Why an Identification Card for the population?  |So that only the required number of people attend the event that is 5000 |   |   |Yes 
 7 | Noting the Arrival and Departure timings of the crowd?   | So that the crowd can be managed more efficiently  |   | Yes  |  
 8 |Quantized number of people from each family that is 4 members from each family   |so that the place is managed well   |   |   |Yes  
 9 |Huge allotted rooms for Security checking    |So that the place is well secured    |   |Yes |  
